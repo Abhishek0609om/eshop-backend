@@ -1,0 +1,24 @@
+name,price,description,image,is_active
+Red Shirt,499.99,High quality red shirt,red_shirt.jpg,True
+Blue Jeans,899.99,Slim fit blue jeans,blue_jeans.jpg,True
+White Sneakers,1299.50,Casual white sneakers,white_sneakers.jpg,True
+Black Hoodie,799.00,Comfortable black hoodie,black_hoodie.jpg,True
+Gray Trousers,699.25,Formal gray trousers,gray_trousers.jpg,True
+Green Polo,599.99,Classic green polo shirt,green_polo.jpg,True
+Denim Jacket,1199.00,Stylish denim jacket,denim_jacket.jpg,True
+Running Shoes,1399.50,Lightweight running shoes,running_shoes.jpg,True
+Leather Wallet,349.99,Genuine leather wallet,leather_wallet.jpg,True
+Sunglasses,299.00,UV-protective sunglasses,sunglasses.jpg,True
+Black T-Shirt,399.00,Everyday black cotton t-shirt,black_tshirt.jpg,True
+Brown Loafers,999.99,Comfortable brown leather loafers,brown_loafers.jpg,True
+Canvas Backpack,749.00,Durable canvas backpack,canvas_backpack.jpg,True
+White Cap,199.00,Casual white baseball cap,white_cap.jpg,True
+Wrist Watch,1599.99,Stylish analog wrist watch,wrist_watch.jpg,True
+Winter Jacket,1799.00,Insulated winter jacket,winter_jacket.jpg,True
+Gym Duffle Bag,649.00,Spacious gym duffle bag,gym_duffle_bag.jpg,True
+Formal Shoes,1299.00,Polished leather formal shoes,formal_shoes.jpg,True
+Check Shirt,599.50,Trendy checkered shirt,check_shirt.jpg,True
+Slim Fit Chinos,849.99,Slim fit stretchable chinos,slim_fit_chinos.jpg,True
+Leather Belt,299.00,Genuine brown leather belt,leather_belt.jpg,True
+Sports Cap,249.00,Quick-dry sports cap,sports_cap.jpg,True
+Travel Wallet,399.00,Multi-compartment travel wallet,travel_wallet.jpg,True
